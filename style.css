@@ -1,0 +1,13 @@
+body {
+    background-color: darkolivegreen;
+    color: aliceblue;
+}
+.video {
+    border: solid black;
+}
+
+button {
+    margin-top: 15px;
+    width: 60px;
+    height: 30px;
+}
